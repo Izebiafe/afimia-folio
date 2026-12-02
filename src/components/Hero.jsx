@@ -9,9 +9,9 @@ import { motion, useAnimation } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 
 const engineeringPillars = [
-  { label: 'System Architecture', desc: 'Component systems that scale across teams' },
-  { label: 'Performance Engineering', desc: 'Sub-100ms interactions, optimized render pipelines' },
-  { label: 'Data-Intensive UIs', desc: 'Interfaces backed by distributed data layers' },
+  { label: 'Business Websites', desc: 'Responsive sites built for clarity and conversion' },
+  { label: 'Website Improvements', desc: 'Better mobile usability, speed, and accessibility' },
+  { label: 'Web Applications', desc: 'Custom React interfaces and API integrations' },
 ];
 
 function Hero() {
@@ -46,17 +46,14 @@ function Hero() {
           className=" flex flex-col md:w-1/2 space-y-8"
         >
           <p className="text-lg text-center text-newGray font-semibold md:text-left dark:text-white">
-            Frontend Engineer — Systems UI
+            Frontend Developer · Websites & Web Applications
           </p>
           <h1 className="text-4xl font-bold text-center md:text-4xl md:text-left text-newDarkGray dark:text-white">
             I'm <span className="text-newYellow">Afimia Fidelis Izebiafe</span>.{' '}
-            <br /> I build scalable, data-driven interfaces.
+            <br /> I build modern websites and web apps for businesses.
           </h1>
           <p className="max-w-sm mx-auto text-center text-newDarkGray md:text-left md:mx-0 dark:text-white">
-            I architect frontend systems that operate reliably at scale — designing
-            state management patterns, API integration layers, and
-            performance-optimized rendering pipelines for high-throughput
-            applications.
+            I help businesses launch responsive websites, improve existing experiences, and build reliable web applications. Available for freelance projects and frontend engineering roles.
           </p>
 
           {/* Engineering Pillars */}
@@ -118,11 +115,13 @@ function Hero() {
           </div>
           <div className="flex flex-wrap justify-center md:justify-start gap-5">
             <a
-              href="#Contact"
+              href="https://wa.me/2347068375567?text=Hi%20Fidelis%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 px-6 text-white font-bold bg-newYellow rounded-md flex gap-1 hover:bg-transparent hover:text-newDarkGray hover:border-2 hover:border-newYellow dark:hover:text-white"
             >
               <LiaEnvelopeSolid className="text-2xl" />
-              Contact Me
+              Start a Project
             </a>
             <a
               href="https://docs.google.com/document/d/1_Z4IdUXV2W7glo8UuYCATbBEhy9-l85o8UJomKgz31s/edit?usp=sharing"
