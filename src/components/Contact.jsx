@@ -11,7 +11,7 @@ function Contact() {
   const [error, setError] = useState('');
 
   const handleSubmit = (e) => {
-    if (!name && !email && !message) {
+    if (!name || !email || !message) {
       e.preventDefault();
       setError('All fields are required');
       setTimeout(() => {
@@ -36,7 +36,7 @@ function Contact() {
           className="mb-16 text-center text-white"
         >
           <h2 className="font-semibold text-4xl mb-3">Contact Me</h2>
-          <p>Open to distributed systems and frontend engineering roles</p>
+          <p>Have a website or web app in mind? Let's discuss your project. Also open to frontend engineering roles.</p>
         </motion.article>
         <div className="flex flex-wrap">
           <div className="w-full shrink-0 grow-0 basis-auto md:mb-0 md:w-6/12 text-white">
@@ -84,7 +84,7 @@ function Contact() {
                   </div>
                   <div className="ml-2">
                     <p className="mb-2 font-bold">Phone</p>
-                    <p>+234-7068-375-567</p>
+                    <a className="underline underline-offset-4" href="https://wa.me/2347068375567?text=Hi%20Fidelis%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">+234 706 837 5567 · Chat on WhatsApp</a>
                   </div>
                 </div>
               </motion.div>
@@ -102,7 +102,7 @@ function Contact() {
             className="w-full shrink-0 grow-0 basis-auto md:mb-0 md:w-6/12"
           >
             <h2 className="mb-6 text-xl text-white">
-              Let's solve hard problems at scale
+              Tell me about your project
             </h2>
             <form
               action="https://formspree.io/f/xrgwpgzk"
@@ -115,7 +115,7 @@ function Contact() {
                   name="name"
                   className="peer block min-h-[auto] w-full rounded-lg border-0 bg-white py-2 px-3 leading-[1.6] outline-none"
                   id="exampleInput90"
-                  placeholder="Name"
+                  placeholder="Name" required
                 />
               </div>
               <div className="relative mb-6" data-te-input-wrapper-init>
@@ -124,7 +124,7 @@ function Contact() {
                   name="email"
                   className="peer block min-h-[auto] w-full rounded-lg border-0 bg-white py-2 px-3 leading-[1.6] outline-none"
                   id="exampleInput91"
-                  placeholder="Email address"
+                  placeholder="Email address" required
                 />
               </div>
               <div className="relative mb-6" data-te-input-wrapper-init>
@@ -133,7 +133,7 @@ function Contact() {
                   id="exampleFormControlTextarea1"
                   name="message"
                   rows="5"
-                  placeholder="Your message"
+                  placeholder="Your message" required
                 ></textarea>
                 {error && <p className="messages mt-3 text-red-600">{error}</p>}
               </div>
