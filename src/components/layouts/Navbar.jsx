@@ -10,9 +10,9 @@ import {
 
 const navigation = [
   { name: 'Home', href: '#hero' },
+  { name: 'Work', href: '#Project' },
   { name: 'About', href: '#About' },
-  { name: 'Skill', href: '#Skill' },
-  { name: 'Project', href: '#Project' },
+  { name: 'Skills', href: '#Skill' },
   { name: 'Contact', href: '#Contact' },
 ];
 

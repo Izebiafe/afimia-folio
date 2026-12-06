@@ -5,10 +5,10 @@ import { LiaDownloadSolid } from 'react-icons/lia';
 
 
 const engineeringFocus = [
-  { label: 'State Architecture', color: 'bg-newbBlue' },
-  { label: 'API Design', color: 'bg-newYellow' },
-  { label: 'Rendering Performance', color: 'bg-newGreen' },
-  { label: 'Systems Observability', color: 'bg-newDarkBlue' },
+  { label: 'React & TypeScript', color: 'bg-newbBlue' },
+  { label: 'API integration', color: 'bg-newDarkBlue' },
+  { label: 'Responsive websites', color: 'bg-newGreen' },
+  { label: 'Webflow & CMS', color: 'bg-newDarkBlue' },
 ];
 
 function About() {
@@ -27,7 +27,7 @@ function About() {
           className="mb-16 text-center text-newDarkGray dark:text-white"
         >
           <h2 className="font-semibold text-4xl mb-3">About Me</h2>
-          <p className="text-newGray dark:text-gray-400">Engineering depth, not just UI polish</p>
+          <p className="text-newGray dark:text-gray-400">Frontend development for product teams and businesses</p>
         </motion.article>
         <div className="card grid grid-cols-1 space-y-10 md:gap-12 md:space-y-0 md:grid-cols-2">
           <motion.figure
@@ -54,16 +54,12 @@ function About() {
             className="card-body p-0 dark:text-white"
           >
             <span>
-              I'm a Frontend Engineer focused on building production-grade
-              interfaces for data-intensive applications. I think in
-              tradeoffs — rendering strategies, state normalization, API
-              contract design, and bundle performance — not just UI components.
+              I’m a frontend developer with over four years of experience. At Leoserve,
+              I worked with designers, backend engineers, and QA on React applications and Webflow sites.
               <br />
               <br />
-              I've shipped interfaces backed by real-time data pipelines, designed
-              component architectures that scale across teams, and built dashboards
-              that surface operational metrics at a glance. My work sits at the
-              intersection of engineering rigor and user clarity.
+              I’m most useful when a project needs to turn a design or an API into something
+              people can use: a dashboard, a booking flow, or a site that works well on a phone.
               <br />
               <br />
               <span className="font-semibold text-newDarkGray dark:text-gray-200">
@@ -88,7 +84,7 @@ function About() {
             </div>
 
             <span className="block text-sm text-newGray dark:text-gray-400">
-              Open to senior frontend roles at engineering-first organizations.
+              Open to freelance projects and frontend engineering roles.
               <br />
               <span className="font-semibold text-newDarkGray dark:text-gray-200">
                 Afimiafidelis95@gmail.com

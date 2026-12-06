@@ -1,26 +1,9 @@
 'use client';
 /* eslint-disable no-unused-vars */
-import { useState } from 'react';
 import { PhoneIcon, EnvelopeIcon } from '@heroicons/react/24/outline';
 import { motion } from 'framer-motion';
 
 function Contact() {
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [message, setMessage] = useState('');
-  const [error, setError] = useState('');
-
-  const handleSubmit = (e) => {
-    if (!name && !email && !message) {
-      e.preventDefault();
-      setError('All fields are required');
-      setTimeout(() => {
-        setError('');
-      }, 2000);
-      return;
-    }
-  };
-
   return (
     <section id="Contact" className="bg-newbBlue">
       <div className="max-w-custom mx-auto px-5 py-28">
@@ -36,7 +19,7 @@ function Contact() {
           className="mb-16 text-center text-white"
         >
           <h2 className="font-semibold text-4xl mb-3">Contact Me</h2>
-          <p>Open to distributed systems and frontend engineering roles</p>
+          <p>Have a website or app in mind? I’m also open to frontend engineering roles.</p>
         </motion.article>
         <div className="flex flex-wrap">
           <div className="w-full shrink-0 grow-0 basis-auto md:mb-0 md:w-6/12 text-white">
@@ -61,7 +44,7 @@ function Contact() {
                   </div>
                   <div className="ml-2">
                     <p className="mb-2 font-bold">Email</p>
-                    <p>Afimiafidelis95@gmail.com</p>
+                    <a className="underline underline-offset-4" href="mailto:afimiafidelis95@gmail.com">afimiafidelis95@gmail.com</a>
                   </div>
                 </div>
               </motion.div>
@@ -102,40 +85,38 @@ function Contact() {
             className="w-full shrink-0 grow-0 basis-auto md:mb-0 md:w-6/12"
           >
             <h2 className="mb-6 text-xl text-white">
-              Let's solve hard problems at scale
+              Tell me about your project or role
             </h2>
             <form
               action="https://formspree.io/f/xrgwpgzk"
-              onSubmit={handleSubmit}
               method="post"
             >
               <div className="relative mb-6" data-te-input-wrapper-init>
                 <input
                   type="text"
                   name="name"
-                  className="peer block min-h-[auto] w-full rounded-lg border-0 bg-white py-2 px-3 leading-[1.6] outline-none"
+                  className="peer block min-h-[auto] w-full rounded-lg border-0 bg-white py-2 px-3 leading-[1.6] focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700 text-gray-900"
                   id="exampleInput90"
-                  placeholder="Name"
+                  placeholder="Name" aria-label="Name" autoComplete="name" required
                 />
               </div>
               <div className="relative mb-6" data-te-input-wrapper-init>
                 <input
                   type="email"
                   name="email"
-                  className="peer block min-h-[auto] w-full rounded-lg border-0 bg-white py-2 px-3 leading-[1.6] outline-none"
+                  className="peer block min-h-[auto] w-full rounded-lg border-0 bg-white py-2 px-3 leading-[1.6] focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700 text-gray-900"
                   id="exampleInput91"
-                  placeholder="Email address"
+                  placeholder="Email address" aria-label="Email address" autoComplete="email" required
                 />
               </div>
               <div className="relative mb-6" data-te-input-wrapper-init>
                 <textarea
-                  className="peer block min-h-[auto] w-full rounded-lg border-0 bg-white py-[0.32rem] px-3 leading-[1.6] outline-none"
+                  className="peer block min-h-[auto] w-full rounded-lg border-0 bg-white py-[0.32rem] px-3 leading-[1.6] focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700 text-gray-900"
                   id="exampleFormControlTextarea1"
                   name="message"
                   rows="5"
-                  placeholder="Your message"
+                  placeholder="Your message" aria-label="Your message" required
                 ></textarea>
-                {error && <p className="messages mt-3 text-red-600">{error}</p>}
               </div>
               <button
                 type="submit"

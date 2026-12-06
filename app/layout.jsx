@@ -3,9 +3,9 @@ import { Analytics } from '@vercel/analytics/react';
 import Providers from './providers';
 
 export const metadata = {
-    title: 'Afimia Fidelis Izebiafe — Frontend Engineer',
+    title: 'Fidelis Afimia | React & Webflow Developer',
     description:
-        'Frontend Engineer specializing in scalable, data-driven interfaces for distributed systems. State architecture, API design, and rendering performance.',
+        'Fidelis Afimia builds React and TypeScript dashboards, booking and checkout flows, and responsive Webflow sites. See projects and get in touch.',
 };
 
 export default function RootLayout({ children }) {

@@ -7,3 +7,76 @@
 html, body {
   scroll-behavior: smooth;
 }
+
+.folio-hero, .folio-work {
+  --folio-ink: #1b2520;
+  --folio-copy: #46564e;
+  --folio-paper: #f7f7ef;
+  --folio-surface: #fffefa;
+  --folio-line: #ccd6cc;
+  --folio-accent: #275141;
+  color: var(--folio-ink);
+  background: var(--folio-paper);
+}
+.dark .folio-hero, .dark .folio-work {
+  --folio-ink: #edf3eb;
+  --folio-copy: #c1ccc4;
+  --folio-paper: #141d19;
+  --folio-surface: #1c2923;
+  --folio-line: #3c5146;
+  --folio-accent: #a8d7bb;
+}
+.folio-hero { border-bottom: 1px solid var(--folio-line); }
+.folio-work { background: var(--folio-surface); }
+.folio-muted { color: var(--folio-copy); }
+.folio-kicker { color: var(--folio-accent); font-size: .75rem; font-weight: 700; letter-spacing: .095em; text-transform: uppercase; }
+.folio-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 46px;
+  border: 1px solid var(--folio-accent); border-radius: .625rem; padding: .65rem 1rem; font-weight: 600;
+}
+.folio-button--primary { background: var(--folio-accent); color: var(--folio-paper); }
+.folio-button:hover { outline: 1px solid var(--folio-accent); outline-offset: 2px; }
+.folio-link { color: var(--folio-accent); font-weight: 600; text-underline-offset: .25em; }
+.folio-link:hover { text-decoration: underline; }
+.folio-hero :focus-visible, .folio-work :focus-visible { outline: 2px solid var(--folio-accent); outline-offset: 4px; }
+.folio-portrait { margin-inline: auto; max-width: 100%; }
+.folio-portrait img { width: min(100%, 300px); aspect-ratio: 1; object-fit: contain; background: #dde9d5; border-radius: 1rem; }
+.folio-portrait figcaption { margin-top: .85rem; font-size: .8rem; color: var(--folio-copy); }
+.folio-filters button {
+  border: 1px solid var(--folio-line); border-radius: 999px; padding: .5rem .8rem; min-height: 44px; font-size: .875rem; font-weight: 600;
+}
+.folio-filters button:hover { border-color: var(--folio-accent); }
+.folio-filters button[aria-pressed="true"] { color: var(--folio-paper); background: var(--folio-accent); border-color: var(--folio-accent); }
+.folio-card { border: 1px solid var(--folio-line); border-radius: 1rem; overflow: hidden; background: var(--folio-paper); scroll-margin-top: 6rem; }
+.folio-cover {
+  position: relative; isolation: isolate; display: flex; padding: 1.1rem 1.35rem;
+  align-items: flex-start; height: 8.5rem; overflow: hidden; background: #234a3b; color: #f4f6ee;
+}
+.folio-cover > span { z-index: 1; font: 600 .68rem/1.4 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .09em; }
+.folio-cover--ameens-kitchen { background: #66382c; }
+.folio-cover--exergie { background: #283c57; }
+.folio-cover--tilhomes { background: #455021; }
+.folio-cover--bookstore { background: #533f60; }
+.folio-art {
+  position: absolute; right: -7px; bottom: -22px; width: min(62%, 290px); height: 96px;
+  border: 1px solid #ffffff50; border-radius: 14px; transform: rotate(-9deg);
+  padding: 12px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px;
+}
+.folio-art i { border: 1px solid #ffffff50; border-radius: 4px; background: #ffffff16; }
+.folio-art i:first-child { grid-column: span 4; height: 13px; }
+.folio-cover--ameens-kitchen .folio-art { transform: rotate(9deg); }
+.folio-cover--exergie .folio-art { transform: skewX(-17deg); }
+.folio-cover--tilhomes .folio-art { transform: rotate(-16deg); }
+.folio-tag { border: 1px solid var(--folio-line); color: var(--folio-copy); border-radius: 999px; padding: .22rem .6rem; font-size: .75rem; }
+.folio-details { border-top: 1px solid var(--folio-line); padding-top: .65rem; }
+.folio-details summary {
+  display: flex; justify-content: space-between; align-items: center; gap: .5rem; min-height: 44px;
+  cursor: pointer; list-style: none; color: var(--folio-accent); font-weight: 600;
+}
+.folio-details summary::-webkit-details-marker { display: none; }
+.folio-details summary span { font-size: 1.35rem; transition: transform .16s ease; }
+.folio-details[open] summary span { transform: rotate(45deg); }
+@media (prefers-reduced-motion: reduce) {
+  html, body { scroll-behavior: auto; }
+  .folio-details summary span { transition: none; }
+}
