@@ -28,6 +28,12 @@ const projects = [
     live: 'https://www.tilhomes.com/',
   },
   {
+    id: 'leoserve-hosting', title: 'Leoserve Hosting', category: 'Business websites', type: 'Web hosting website',
+    tags: ['Frontend development', 'Website updates'],
+    summary: 'Contributed frontend updates to Leoserve’s Canadian web hosting site, including work on its green hosting page.',
+    live: 'https://leoservehosting.com/',
+  },
+  {
     id: 'bookstore', title: 'Bookstore', category: 'Web applications', type: 'Open-source React project',
     tags: ['React', 'Redux'],
     summary: 'A public code sample showing a React interface and Redux state management.',
@@ -35,7 +41,7 @@ const projects = [
   },
 ];
 
-const filters = ['All work', 'Web applications', 'Webflow'];
+const filters = ['All work', 'Web applications', 'Webflow', 'Business websites'];
 
 export default function Project() {
   const [filter, setFilter] = useState(filters[0]);
@@ -47,7 +53,7 @@ export default function Project() {
         <div className="max-w-2xl">
           <p className="folio-kicker">Portfolio</p>
           <h2 id="work-heading" className="mt-3 text-4xl md:text-5xl font-semibold tracking-tight">Selected work</h2>
-          <p className="mt-4 text-base folio-muted">React dashboards, a restaurant ordering flow, and live Webflow sites. Here’s what I contributed to each.</p>
+          <p className="mt-4 text-base folio-muted">Dashboards, restaurant ordering, and live business sites. Here’s what I contributed to each.</p>
         </div>
         <div className="folio-filters mt-7 flex flex-wrap gap-2" role="group" aria-label="Filter projects">
           {filters.map((option) => (
