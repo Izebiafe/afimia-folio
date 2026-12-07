@@ -18,7 +18,7 @@ export default function Hero() {
             <a className="folio-button" href="#Contact">Get in touch <FiArrowUpRight aria-hidden="true" /></a>
           </div>
           <div className="mt-6 flex flex-wrap gap-4 items-center">
-            <a className="folio-link" href="https://docs.google.com/document/d/1_Z4IdUXV2W7glo8UuYCATbBEhy9-l85o8UJomKgz31s/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Résumé</a>
+            <a className="folio-link" href="/Fidelis_Afimia_Frontend_CV.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
             <a className="folio-link inline-flex items-center gap-1.5" href="https://github.com/Izebiafe" target="_blank" rel="noopener noreferrer"><FiGithub aria-hidden="true" />GitHub</a>
             <a className="folio-link inline-flex items-center gap-1.5" href="https://www.linkedin.com/in/izebiafe/" target="_blank" rel="noopener noreferrer"><FiLinkedin aria-hidden="true" />LinkedIn</a>
           </div>
